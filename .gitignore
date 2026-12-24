@@ -1,0 +1,10 @@
+# Personal reference material (not part of the portfolio)
+referensi_analisis_data/
+
+# Excel temporary/lock files
+~$*
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
